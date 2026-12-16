@@ -2,7 +2,12 @@
 
 This file provides guidance to Claude Code when working with this repository.
 
+**Agents and the farm office:** follow **[AGENTS.md](AGENTS.md)**. It is the workflow for any coding agent: read [Docs/ROADMAP.md](Docs/ROADMAP.md) and [Docs/FARM_OFFICE.md](Docs/FARM_OFFICE.md) before adding farm-platform code, extend what is already there, and keep the safety rules in AGENTS.md. This file is the guidance-host architecture. Where they disagree about the farm office, AGENTS.md and the roadmap win.
+
 **Key documentation:**
+- **[AGENTS.md](AGENTS.md)** - Rules for coding agents: branch workflow, farm-office safety, where to extend
+- **[Docs/ROADMAP.md](Docs/ROADMAP.md)** - Farm-platform areas, status, owners, and the next step for each
+- **[Docs/FARM_OFFICE.md](Docs/FARM_OFFICE.md)** - Farm office file formats, roles, and the import provenance spec
 - **[Docs/ARCHITECTURE.md](Docs/ARCHITECTURE.md)** - Full architecture: services, state management, data flow
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** - Contributor guide with cross-platform parity rules
 - **[PGN.md](PGN.md)** - UDP packet protocol for hardware communication
